@@ -2,6 +2,9 @@ name: Java CI with Maven
 
 on: [push, pull_request]
 
+permissions:
+  contents: read
+
 jobs:
   build:
 
@@ -20,4 +23,3 @@ jobs:
       run: mvn spotless:check
     - name: Create WAR
       run: mvn package
-
